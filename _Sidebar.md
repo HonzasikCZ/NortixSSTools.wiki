@@ -12,7 +12,9 @@
 
 ## NORTBOXSSTOOLS PROGRAMS
 
-#### ■ IDK
+#### ■ [Included tools](https://github.com/HonzasikCZ/NortBoxSSTools/wiki/NortBoxSSTools-programs#included-tools)
+
+#### ■ [Optional tools](https://github.com/HonzasikCZ/NortBoxSSTools/wiki/NortBoxSSTools-programs#optional-tools)
 
 ## NORTBOXSSTOOLS WEBSITE
 
