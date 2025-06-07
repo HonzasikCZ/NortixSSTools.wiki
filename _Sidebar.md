@@ -7,8 +7,8 @@
 ## HOW TO DO SCREESHARE (SS)
 
 #### ■ [Ways to Perform a ScreenShare (SS)](How-to-do-ScreenShare-(SS)#ways-to-perform-a-screenshare-ss)  
-#### ■ [Screen sharing and direct remote access](How-to-do-ScreenShare-(SS)#screen-sharing-and-direct-remote-access)  
-#### ■ [Advantages and disadvantages](How-to-do-ScreenShare-(SS)#advantages-and-disadvantages)
+#### ■ [Screen sharing and direct remote access](How-to-do-ScreenShare-(SS)#remote-access-programs)  
+#### ■ [Advantages and disadvantages](How-to-do-ScreenShare-(SS)#what-screenshare-tools-to-use?)
 
 ## NORTBOXSSTOOLS PROGRAMS
 
