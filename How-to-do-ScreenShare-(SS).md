@@ -9,3 +9,12 @@ Direct access is most commonly done using remote desktop software such as AnyDes
 
 ## Advantages and disadvantages
 
+idk...
+
+## Remote access programs
+
+idk...
+
+## What ScreenShare tools to use?
+
+NortBoxSSTools on top!
