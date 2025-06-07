@@ -8,7 +8,7 @@
 
 #### ■ [Ways to Perform a ScreenShare (SS)](How-to-do-ScreenShare-(SS)#ways-to-perform-a-screenshare-ss)  
 #### ■ [Remote access programs](How-to-do-ScreenShare-(SS)#remote-access-programs)  
-#### ■ [What ScreenShare tools to use?](How-to-do-ScreenShare-(SS)#what-screenshare-tools-to-use?)
+#### ■ [What ScreenShare tools to use?](How-to-do-ScreenShare-(SS)#what-screenshare-tools-to-use)
 
 ## NORTBOXSSTOOLS PROGRAMS
 
