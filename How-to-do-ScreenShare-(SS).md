@@ -15,6 +15,10 @@ idk...
 
 idk...
 
+## Advantages and disadvantages
+
+idk...
+
 # What ScreenShare tools to use?
 
 NortBoxSSTools on top!
