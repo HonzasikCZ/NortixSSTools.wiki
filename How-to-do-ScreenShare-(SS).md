@@ -11,10 +11,10 @@ Direct access is most commonly done using remote desktop software such as AnyDes
 
 idk...
 
-## Remote access programs
+# Remote access programs
 
 idk...
 
-## What ScreenShare tools to use?
+# What ScreenShare tools to use?
 
 NortBoxSSTools on top!
