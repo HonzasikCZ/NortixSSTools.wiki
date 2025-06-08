@@ -19,7 +19,7 @@ AnyDesk is widely used and trusted by many servers, but is it really as good as 
 
 ## Advantages and disadvantages
 
-### AnyDesk:
+### [AnyDesk:](https://anydesk.com)
 
 **+** Widely adopted and trusted in professional environments  
 **+** High performance even on low-bandwidth connections  
@@ -34,8 +34,9 @@ AnyDesk is widely used and trusted by many servers, but is it really as good as 
 **-** Requires internet access even for LAN usage (unless configured manually)  
 **-** Shows ads in the free version
 
+## Advantages and disadvantages
 
-### RustDesk:
+### [RustDesk:](https://rustdesk.com/)
 
 **+** Open-source and free to use  
 **+** Self-hostable, giving full control over data and privacy  
@@ -49,6 +50,10 @@ AnyDesk is widely used and trusted by many servers, but is it really as good as 
 **-** Documentation and support are still maturing  
 **-** Occasional stability issues or bugs  
 **-** Not as well-known or trusted in enterprise environments yet
+
+## What’s the Best Choice?
+
+For greater security and convenience, RustDesk comes out on top. Its self-hosting capability and relatively low profile provide enhanced safety for both players and admin team members.
 
 # What ScreenShare tools to use?
 
