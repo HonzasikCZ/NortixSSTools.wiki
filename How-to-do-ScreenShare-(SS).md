@@ -13,11 +13,21 @@ idk...
 
 # Remote access programs
 
-idk...
+There are several programs that allow remote access to a computer, but which one is truly the best?
+In particular, we’ll take a closer look at the well-known program AnyDesk and the lesser-known alternative, RustDesk.
+AnyDesk is widely used and trusted by many servers, but is it really as good as it seems?
 
 ## Advantages and disadvantages
 
-idk...
+#### AnyDesk:
+
+**+** fdsfsd
+**-** fdsfsgfd
+
+#### RustDesk:
+
+**+** fdsfsdg
+**-** fdsfsgdfg
 
 # What ScreenShare tools to use?
 
