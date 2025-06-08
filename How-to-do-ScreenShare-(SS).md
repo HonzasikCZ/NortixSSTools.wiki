@@ -19,7 +19,7 @@ AnyDesk is widely used and trusted by many servers, but is it really as good as 
 
 ## Advantages and disadvantages
 
-### [AnyDesk:](https://anydesk.com)
+### [AnyDesk](https://anydesk.com)
 
 **+** Widely adopted and trusted in professional environments  
 **+** High performance even on low-bandwidth connections  
@@ -34,7 +34,7 @@ AnyDesk is widely used and trusted by many servers, but is it really as good as 
 **-** Requires internet access even for LAN usage (unless configured manually)  
 **-** Shows ads in the free version
 
-### [RustDesk:](https://rustdesk.com/)
+### [RustDesk](https://rustdesk.com/)
 
 **+** Open-source and free to use  
 **+** Self-hostable, giving full control over data and privacy  
