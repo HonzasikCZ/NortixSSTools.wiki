@@ -34,8 +34,6 @@ AnyDesk is widely used and trusted by many servers, but is it really as good as 
 **-** Requires internet access even for LAN usage (unless configured manually)  
 **-** Shows ads in the free version
 
-## Advantages and disadvantages
-
 ### [RustDesk:](https://rustdesk.com/)
 
 **+** Open-source and free to use  
