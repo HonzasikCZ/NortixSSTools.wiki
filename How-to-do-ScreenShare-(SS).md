@@ -64,3 +64,4 @@ The main programs typically used include [Process Hacker](https://sourceforge.ne
 If you're looking for a trusted and well-maintained bundle of screenshare tools, [NortBoxSSTools](https://github.com/HonzasikCZ/NortBoxSSTools) is definitely worth considering.
 [NortBoxSSTools](https://github.com/HonzasikCZ/NortBoxSSTools) also provides a dedicated [website](https://nortboxsstools.vercel.app/), offering a more trustworthy environment for players who may be hesitant to run unknown programs from a downloaded archive. Instead, they can download all the necessary tools from one place using official links.
 This helps players feel safer and more comfortable — which is one of the most important aspects of any screenshare session.
+If you’re curious about which programs NortBoxSSTools includes and want to know what they do, [click here](https://github.com/HonzasikCZ/NortBoxSSTools/wiki/NortBoxSSTools-programs).
