@@ -19,16 +19,45 @@ AnyDesk is widely used and trusted by many servers, but is it really as good as 
 
 ## Advantages and disadvantages
 
-#### AnyDesk:
+### AnyDesk:
 
-**+** fdsfsd
-**-** fdsfsgfd
+**+** Widely adopted and trusted in professional environments  
+**+** High performance even on low-bandwidth connections  
+**+** Easy setup and intuitive user interface  
+**+** Offers mobile and cross-platform support  
+**+** Strong support and regular updates  
 
-#### RustDesk:
+**-** Closed-source and proprietary  
+**-** Some features are limited in the free version  
+**-** Privacy concerns due to centralized servers  
+**-** Heavier resource usage compared to minimalist alternatives  
+**-** Requires internet access even for LAN usage (unless configured manually)  
+**-** Shows ads in the free version
 
-**+** fdsfsdg
-**-** fdsfsgdfg
+
+### RustDesk:
+
+**+** Open-source and free to use  
+**+** Self-hostable, giving full control over data and privacy  
+**+** Lightweight and minimalistic  
+**+** Good performance, especially in LAN environments  
+**+** Active and growing community  
+**+** Completely ad-free
+
+**-** Less polished user interface  
+**-** Fewer features compared to commercial solutions  
+**-** Documentation and support are still maturing  
+**-** Occasional stability issues or bugs  
+**-** Not as well-known or trusted in enterprise environments yet
 
 # What ScreenShare tools to use?
 
-NortBoxSSTools on top!
+Servers may approach inspections differently. Some may require the player to download screenshare tools (SS tools) provided by the admin team or based on their instructions. Alternatively, an admin team member might directly download the necessary screenshare programs to the player’s computer during a remote access session.
+To speed up and streamline the process, many servers prepare these tools in advance.
+
+So which programs are most suitable for inspections, and is it worth using a bundled package of such SS tools?
+The main programs typically used include [Process Hacker](https://sourceforge.net/projects/processhacker/) (or its newer version, [System Informer](https://systeminformer.com/)), [WinPrefetchView](https://www.nirsoft.net/utils/win_prefetch_view.html), [LastActivityView](https://www.nirsoft.net/utils/computer_activity_view.html), and also various tools from the [Echo](https://echo.ac/) website.
+
+If you're looking for a trusted and well-maintained bundle of screenshare tools, [NortBoxSSTools](https://github.com/HonzasikCZ/NortBoxSSTools) is definitely worth considering.
+[NortBoxSSTools](https://github.com/HonzasikCZ/NortBoxSSTools) also provides a dedicated [website](https://nortboxsstools.vercel.app/), offering a more trustworthy environment for players who may be hesitant to run unknown programs from a downloaded archive. Instead, they can download all the necessary tools from one place using official links.
+This helps players feel safer and more comfortable — which is one of the most important aspects of any screenshare session.
