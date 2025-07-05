@@ -61,7 +61,7 @@ To speed up and streamline the process, many servers prepare these tools in adva
 So which programs are most suitable for inspections, and is it worth using a bundled package of such SS tools?
 The main programs typically used include [Process Hacker](https://sourceforge.net/projects/processhacker/) (or its newer version, [System Informer](https://systeminformer.com/)), [WinPrefetchView](https://www.nirsoft.net/utils/win_prefetch_view.html), [LastActivityView](https://www.nirsoft.net/utils/computer_activity_view.html), and also various tools from the [Echo](https://echo.ac/) website.
 
-If you're looking for a trusted and well-maintained bundle of screenshare tools, [NortBoxSSTools](https://github.com/HonzasikCZ/NortBoxSSTools) is definitely worth considering.
-[NortBoxSSTools](https://github.com/HonzasikCZ/NortBoxSSTools) also provides a dedicated [website](https://nortboxsstools.vercel.app/), offering a more trustworthy environment for players who may be hesitant to run unknown programs from a downloaded archive. Instead, they can download all the necessary tools from one place using official links.
+If you're looking for a trusted and well-maintained bundle of screenshare tools, [NortixSSTools](https://github.com/HonzasikCZ/NortixSSTools) is definitely worth considering.
+[NortixSSTools](https://github.com/HonzasikCZ/NortixSSTools) also provides a dedicated [website](https://nortixsstools.vercel.app/), offering a more trustworthy environment for players who may be hesitant to run unknown programs from a downloaded archive. Instead, they can download all the necessary tools from one place using official links.
 This helps players feel safer and more comfortable — which is one of the most important aspects of any screenshare session.
-If you’re curious about which programs NortBoxSSTools includes and want to know what they do, [click here](https://github.com/HonzasikCZ/NortBoxSSTools/wiki/NortBoxSSTools-programs).
+If you’re curious about which programs NortBoxSSTools includes and want to know what they do, [click here](https://github.com/HonzasikCZ/NortixSSTools/wiki/NortixSSTools-programs).
