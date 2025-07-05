@@ -10,12 +10,12 @@
 #### ■ [Remote access programs](How-to-do-ScreenShare-(SS)#remote-access-programs)  
 #### ■ [What ScreenShare tools to use?](How-to-do-ScreenShare-(SS)#what-screenshare-tools-to-use)
 
-## NORTBOXSSTOOLS PROGRAMS
+## NORTIXSSTOOLS PROGRAMS
 
-#### ■ [Included tools](https://github.com/HonzasikCZ/NortBoxSSTools/wiki/NortBoxSSTools-programs#included-tools)
+#### ■ [Included tools](https://github.com/HonzasikCZ/NortixSSTools/wiki/NortixSSTools-programs#included-tools)
 
-#### ■ [Optional tools](https://github.com/HonzasikCZ/NortBoxSSTools/wiki/NortBoxSSTools-programs#optional-tools)
+#### ■ [Optional tools](https://github.com/HonzasikCZ/NortixSSTools/wiki/NortixSSTools-programs#optional-tools)
 
-## NORTBOXSSTOOLS WEBSITE
+## NORTIXSSTOOLS WEBSITE
 
-#### ■ [Website](https://github.com/HonzasikCZ/NortBoxSSTools/wiki/NortBoxSSTools-website)
+#### ■ [Website](https://github.com/HonzasikCZ/NortixSSTools/wiki/NortixSSTools-website)
