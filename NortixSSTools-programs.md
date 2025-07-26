@@ -4,7 +4,7 @@
 
 idk
 
-## [System Informer](https://github.com/winsiderss/si-builds/releases/download/3.2.25152.1910/systeminformer-3.2.25152.1910-bin.zip)
+## [System Informer](https://github.com/winsiderss/si-builds/releases/download/3.2.25205.658/systeminformer-3.2.25205.658-bin.zip)
 
 idk
 
@@ -20,7 +20,7 @@ idk
 
 idk
 
-## [Everything](https://www.voidtools.com/Everything-1.5.0.1393a.x86.zip)
+## [Everything](https://www.voidtools.com/Everything-1.5.0.1396a.x86.zip)
 
 idk
 
