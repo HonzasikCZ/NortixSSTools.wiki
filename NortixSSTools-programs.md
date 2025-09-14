@@ -40,13 +40,13 @@ idk
 
 idk
 
-## [Luyten (Java Decompiler)](https://github.com/ThexXTURBOXx/Luyten/releases/download/v0.8.2/luyten-0.8.2.exe)
+## [Jd-Gui](https://github.com/QuentiumYT/jd-gui/releases/download/v1.7.2/jd-gui-windows-1.7.2.zip)
 
 idk
 
 # Optional tools
 
-## [Recaf (Java Decompiler)](https://github.com/Col-E/Recaf-Launcher/releases/download/0.8.2/recaf-gui-0.8.2.jar)
+## [Recaf](https://github.com/Col-E/Recaf-Launcher/releases/download/0.8.2/recaf-gui-0.8.2.jar)
 
 idk
 
@@ -55,5 +55,9 @@ idk
 idk
 
 ## [Echo USBDeview](https://dl.echo.ac/tool/usb)
+
+idk
+
+## [Luyten](https://github.com/ThexXTURBOXx/Luyten/releases/download/v0.8.2/luyten-0.8.2.exe)
 
 idk
