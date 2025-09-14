@@ -1,6 +1,6 @@
 # Included tools
 
-## [System Informer](https://github.com/winsiderss/si-builds/releases/download/3.2.25205.658/systeminformer-3.2.25205.658-bin.zip)
+## [System Informer](https://github.com/winsiderss/si-builds/releases/download/3.2.25228.309/systeminformer-3.2.25228.309-bin.zip)
 
 idk
 
@@ -16,7 +16,7 @@ idk
 
 idk
 
-## [Everything](https://www.voidtools.com/Everything-1.5.0.1396a.x86.zip)
+## [Everything](https://www.voidtools.com/Everything-1.5.0.1399a.x86.zip)
 
 idk
 
@@ -46,7 +46,7 @@ idk
 
 # Optional tools
 
-## [Recaf](https://github.com/Col-E/Recaf-Launcher/releases/download/0.8.2/recaf-gui-0.8.2.jar)
+## [Recaf](https://github.com/Col-E/Recaf-Launcher/releases/download/0.8.8/recaf-gui-0.8.8.jar)
 
 idk
 
