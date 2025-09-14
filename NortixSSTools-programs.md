@@ -32,7 +32,7 @@ idk
 
 idk
 
-## [VMAware](https://github.com/kernelwernel/VMAware)
+## [VMDetector](https://github.com/kernelwernel/VMAware)
 
 idk
 
