@@ -1,9 +1,5 @@
 # Included tools
 
-## [ProcessHacker](https://altushost-swe.dl.sourceforge.net/project/processhacker/processhacker2/processhacker-2.39-bin.zip?viasf=1)
-
-idk
-
 ## [System Informer](https://github.com/winsiderss/si-builds/releases/download/3.2.25205.658/systeminformer-3.2.25205.658-bin.zip)
 
 idk
